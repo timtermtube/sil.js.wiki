@@ -19,5 +19,5 @@ Create a thread. It returns SIL (It means new Thread) (a count of thread in SIL.
 ```
 
 ``` Typescript
-SILJS.THREADS = function (func: VoidFunction, name="WorkingAnt", params=Array<any>): SIL
+SILJS.newThread = function (func: VoidFunction, name="WorkingAnt", params=Array<any>): SIL
 ```
