@@ -6,11 +6,7 @@ It's real thing to use SIL.JS! If function SILSupport() doesn't return true, It'
 ```
 
 ```typescript
-const __ = {
-    THREADS: Array<SIL>,
-    newThread: VoidFunction,
-    /* newThread(func: VoidFunction, name="WorkingAnt", params=Array<any>) */
-}
+(Wrapper).THREADS: Array<SIL> = [];
 ```
 
 # __SIL Interface
