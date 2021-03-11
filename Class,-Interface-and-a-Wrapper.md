@@ -1,13 +1,18 @@
 ## NOTE: Every documentations were written in TypeScript, based of '***.d.ts'
 
-# Wrapper that is exported as default
+# Wrapper
 ```
-It's real thing to use SIL.JS! If function SILSupport() doesn't return true, It's not constructed to that.
+It's real thing to use SIL.JS! If function SILSupport() doesn't return true, It's not constructed to that. and It's also exported as default.
 ```
 
-```typescript
-(Wrapper).THREADS: Array<SIL> = [];
 ```
+interface Wrapper {
+    THREADS: Array<SIL>;
+    newThread: VoidFunction
+}
+
+/* newThread(func: VoidFunction, name="WorkingAnt", params=Array<any>) */
+/* It creates new thread and It also returns Thread is constructed as SIL. */
 
 # __SIL Interface
 ```
