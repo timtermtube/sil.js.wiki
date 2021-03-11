@@ -13,6 +13,7 @@ interface Wrapper {
 
 /* newThread(func: VoidFunction, name="WorkingAnt", params=Array<any>) */
 /* It creates new thread and It also returns Thread is constructed as SIL. */
+```
 
 # __SIL Interface
 ```
