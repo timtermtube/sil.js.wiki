@@ -1,9 +1,32 @@
-## NOTE: Every Functions' documentations were written in based of d.ts (TypeScript)
-
+## NOTE: Every documentations were written in TypeScript, based of '***.d.ts'
 # SILSupport Function
 ```
 Check whether the client supports SIL.JS.
 ```
 ```typescript
 function SILSupport(): boolean
+```
+
+# ThreadWorker Function
+```
+Working method on the new Thread. It'll be to String when the Thread will be runned.
+```
+```typescript
+function ThreadWorker(): never
+```
+
+# Encrypt Function
+```
+Encrypt SIL System Datas.
+```
+```typescript
+function encrypt(string: string): Array<number>
+```
+
+# Decrypt Function
+```
+Decrypt SIL System Datas.
+```
+```typescript
+function decrypt(array: Array<number>): string
 ```
