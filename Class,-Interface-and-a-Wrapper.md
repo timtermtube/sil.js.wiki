@@ -5,7 +5,7 @@
 It's real thing to use SIL.JS! If function SILSupport() doesn't return true, It's not constructed to that. and It's also exported as default.
 ```
 
-```
+``` typescript
 interface Wrapper {
     THREADS: Array<SIL>;
     newThread: VoidFunction
