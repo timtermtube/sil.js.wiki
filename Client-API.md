@@ -11,6 +11,7 @@ interface Wrapper {
     THREADS: Array<SIL>;
     newThread: VoidFunction
 }
+```
 
 # newThread
 ```
