@@ -1,4 +1,6 @@
 ## NOTE: Every documentations were written in TypeScript, based of '***.d.ts'
+## THEY ARE SYSTEM API. It isn't helpful and useful for clients.
+
 # SILSupport Function
 ```
 Check whether the client supports SIL.JS.
