@@ -1,5 +1,18 @@
 ## NOTE: Every documentations were written in TypeScript, based of '***.d.ts'
 
+# Wrapper that is exported as default
+```
+It's real thing to use SIL.JS! If function SILSupport() doesn't return true, It's not constructed to that.
+```
+
+```typescript
+{
+    THREADS: Array<SIL>,
+    newThread: VoidFunction,
+    /* newThread(func: VoidFunction, name="WorkingAnt", params=Array<any>) */
+}
+```
+
 # __SIL Interface
 ```
 Construct the core for running the new thread. It is used on a class, SIL.
@@ -20,7 +33,7 @@ interface __SIL {
 Construct the core for running the new thread. It uses interface, __SIL.
 ```
 
-```
+```typescript
 class SIL implements __SIL {
     public __WORKER: Worker;
     public name: string;
