@@ -19,14 +19,14 @@ interface Wrapper {
 Construct the core for running the new thread. It is used on a class, SIL.
 ```
 
-```typescript
+``` typescript
 interface __SIL {
-        __TEMPURL: string;
-        __WORKER: Worker;
-        name: string,
-        number: number,
-        sendAndBack: null,
-    }
+    __TEMPURL: string;
+    __WORKER: Worker;
+    name: string,
+    number: number,
+    sendAndBack: null,
+}
 ```
 
 # SIL Class
