@@ -2,6 +2,8 @@
 Welcome to the sil.js wiki! This wiki is the guide of sil.js.
 
 # Before To Start, You have to know
+If you want to know what methods are available in the new thread, Read <a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API"><p>THERE</p></a>.
+
 You CAN'T use some browser native methods with babel natively. if you use, like "self.{NATIVE METHODS}".
 
 You CAN'T use require, import in the new thread. 
