@@ -14,7 +14,7 @@ function SILSupport(): boolean
 Working method on the new Thread. It'll be to String when the Thread will be runned.
 ```
 ```typescript
-function ThreadWorker(): never
+function ThreadWorker(func: VoidFunction, params: Array<any>, tNumber: number): never
 ```
 
 # Encrypt Function
