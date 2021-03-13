@@ -12,7 +12,8 @@ interface __SIL {
     __WORKER: Worker;
     name: string,
     number: number,
-    sendAndBack: null,
+    sendAndBack: VoidFunction,
+    __RETURNCALLBACK: VoidFunction
 }
 ```
 
@@ -28,8 +29,9 @@ class SIL implements __SIL {
     public number: number;
     public __TEMPURL: string;
     public sendAndBack: null;
+    public __RETURNCALLBACK: VoidFunction;
 
-    constructor(func: VoidFunction, name: string, params: Array<any>, number: number);
+    constructor(func: VoidFunction, name: string, params: Array<any>, number: number, returnCB: VoidFunction);
     /* constructor(): Construct new core */
 
     killThis(): never
