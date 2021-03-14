@@ -9,7 +9,7 @@ It exports as default. It'll be written as the form like... (SILJS.{each methods
 ``` typescript
 interface Wrapper {
     THREADS: Array<SIL>;
-    newThread: VoidFunction
+    newThread(func: Function, name: string, params: Array<any>, return_callback: Function): SIL
 }
 ```
 
@@ -19,5 +19,5 @@ Create a thread. It returns SIL (It means new Thread) (a count of thread in SIL.
 ```
 
 ``` Typescript
-SILJS.newThread = function (func: VoidFunction, name="WorkingAnt", params=Array<any>, return_callback: VoidFunction): SIL
+SILJS.newThread = function (func: Function, name: string, params: Array<any>, return_callback: Function)): SIL
 ```
